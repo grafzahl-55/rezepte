@@ -47,7 +47,11 @@
 - **Autorin Shiba:** „Chicken Tikka Masala ist eins der beliebtesten Gerichte auf der indischen Speisekarte. Mein Rezept wird nur mit frischen Zutaten zubereitet, wie Knoblauch und Ingwer. Unglaublich lecker!"
 
 ## Eigene Bemerkungen
-(noch keine)
+
+- Wir hatten das mit 600g Hähnchenbrust - kann beim nächsten Mal mehr sein.
+- Vor dem Marinieren nicht so klein schneiden.
+- Marinade: Weniger Joghurt. Nur die Hälfte der Gewürze nehmen, den Rest  für die Sauce benutzen. (Marinade wird danach entsorgt.)
+- Sauce: 400g Tomaten war zu viel.
 
 ---
 *Klassisches indisches Hähnchengericht mit cremiger Tomatensauce — schnelle Hauptgerichte für 4 Personen.*
