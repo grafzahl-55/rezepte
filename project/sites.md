@@ -45,6 +45,7 @@ Aktualisiert beim Import (Zeile/Rezept + Datum).
 | Site | Status | Details |
 | --- | --- | --- |
 | **rewe.de** | ✅ | **Kein direktes Scraping möglich** (WAF/Bot-Schutz). Import über **WebClipper-Clipping** aus dem `Clippings/`-Verzeichnis. Zutaten in Markdown-Tabelle, Zubereitung als Aufzählung, Bild als `img`-Tag im Clipping. **Irish Stew** (`Clippings/Irish Stew.md`, Rezept für 4 Portionen → kein Skalieren nötig) → Rezept-Datei + Bild. Irish Stew-Bild (`c.rewe-static.de` PNG-URL → tatsächlich JPEG, progressive → mit `PIL` in Baseline konvertiert). Avocado Wrap Dill Dip (`Clippings/Avocado-Wrap mit Dill-Dip.md`) → Rezept-Datei + Bild. **Bunter Gemüse-Tofu-Salat mit Schwarzkümmelöl-Dressing** (`Clippings/Bunter Gemüse-Tofu-Salat mit Schwarzkümmelöl-Dressing.md`, Rezept für 4 → kein Skalieren nötig) → Rezept-Datei + Bild. Tofu-Salat-Bild ist im Clipping (`c.rewe-static.de` PNG-URL → tatsächlich JPEG, progressive → mit `PIL` in Baseline konvertiert). (aktualisiert 25.11.2026, Bunter Gemüse-Tofu-Salat) |
+| **oetker.de** | ✅ | **Direktes Scraping funktioniert** (kein Bot-Schutz) — kein Clipping nötig. `curl` + `Mozilla/5.0` + extrahiertes Rezept aus HTML (`<strong>`-Mengen, `##`-Schritte). Rezept für 4 Portionen → kein Skalieren nötig. **Käsekuchen** (`Clippings/Käsekuchen Rezept.md`) → Rezept-Datei + Bild. Hero-Bild war **WebP (VP8)** → mit `ffmpeg -frames:v 1 -c:v mjpeg` in echtes Baseline-JPEG konvertiert. (geprüft 04.12.2026, Käsekuchen) |
 
 ## Anmerkungen
 
