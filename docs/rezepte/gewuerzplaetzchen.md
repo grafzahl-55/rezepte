@@ -6,7 +6,7 @@
 - **Arbeitszeit:** 40 Min. · **Gesamtzeit:** 53 Min. · **Schwierigkeit:** Simpl
 - **Für:** 1 Portion · **Erstellt:** 14.12.2020
 - **Allergene:** Gluten · Eier · Milch
-
+#gut 
 ![Gewürzplätzchen](../images/gewuerzplaetzchen-img.jpg)
 
 ## Zutaten

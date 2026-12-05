@@ -70,4 +70,6 @@
 - [x] [https://www.gewuerze-der-welt.net/rezepte/hauptgang/orientalische-hackfleisch-fladen-mit-baharat-unserem-gewuerz-des-monats](https://www.gewuerze-der-welt.net/rezepte/hauptgang/orientalische-hackfleisch-fladen-mit-baharat-unserem-gewuerz-des-monats)
 - [x] https://asiastreetfood.com/blogs/rezept/funf-gewurze-tofu
 - [x] https://www.lecker.de/klassischer-gemueseeintopf-70683.html
+- [x] https://www.chefkoch.de/rezepte/kommentare/3965371607897689/Gewuerzplaetzchen.html
+
 
