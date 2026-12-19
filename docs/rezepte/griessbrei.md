@@ -7,6 +7,7 @@
 - **Für:** 4 Portionen · **Erstellt:** 2024-10
 - **Allergene:** Gluten · Milch
 
+#gut 
 ![Grießbrei](../images/griessbrei-img.jpg)
 
 ## Zutaten
