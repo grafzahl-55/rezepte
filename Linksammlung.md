@@ -71,5 +71,7 @@
 - [x] https://asiastreetfood.com/blogs/rezept/funf-gewurze-tofu
 - [x] https://www.lecker.de/klassischer-gemueseeintopf-70683.html
 - [x] https://www.chefkoch.de/rezepte/kommentare/3965371607897689/Gewuerzplaetzchen.html
+- [x] https://emmikochteinfach.de/griessbrei-selber-machen/ 
+
 
 
